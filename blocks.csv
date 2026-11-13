@@ -1,0 +1,34 @@
+sheet,column,header,first_row,last_row,cells,stream_first_0based,stream_last_0based,A,B,lower_bound,scaled
+Fig.2c,B,bead BSA; tetramer -,73,106,34,1000,1033,8926,3014,0,yes
+Fig.2c,B,bead BSA; tetramer -,20,59,40,8000,8039,9000,2600,0,yes
+Fig.2c,C,bead PD-L1; tetramer -,75,120,46,13099,13144,7482,3235,0,yes
+Fig.2c,D,bead BSA; tetramer PD-L1,27,57,31,4000,4030,11000,4200,0,yes
+Fig.2c,D,bead BSA; tetramer PD-L1,71,114,44,15000,15043,10000,3435,0,yes
+Fig.2c,E,bead PD-L2; tetramer -,29,59,31,5000,5030,4000,1500,0,yes
+Fig.2c,E,bead PD-L2; tetramer -,80,119,40,14099,14138,6000,3235,0,yes
+Fig.2c,F,bead BSA; tetramer PD-L2,32,62,31,7000,7030,7368,3377,0,yes
+Fig.3c,D,4pN PD-L1,31,60,30,13000,13029,3496,1435,0,yes
+Fig.3c,E,4pN PD-L2,14,59,46,15000,15045,3696,1435,0,yes
+Fig.3c,F,4pN PD-L1,16,62,47,9000,9046,1683,735,0,yes
+Fig.3c,G,4pN PD-L2,13,57,45,11000,11044,1683,935,0,yes
+Fig3d,D,4pN PD-L1,31,60,30,12000,12029,2500,1800,0,no
+Fig3d,E,4pN PD-L2,14,59,46,14000,14045,7100,2800,0,no
+Fig3d,F,4pN PD-L1,16,62,47,8000,8046,524,444,0,no
+Fig3d,G,4pN PD-L2,13,60,48,10000,10047,1124,943,0,no
+Fig.6i,A,WT,17,60,44,1000,1043,11950,5173,0,yes
+Fig.6i,B,A132K,18,59,42,3000,3041,8083,2135,0,yes
+Fig.6i,C,L128A/ K131A,18,60,43,5000,5042,6083,2135,0,yes
+Fig.6i,D,K131A,18,60,43,7000,7042,5083,2435,0,yes
+Fig.6j,A,WT,17,60,44,1000,1043,11950,5173,0,yes
+Fig.6j,B,A132K,18,59,42,3000,3041,8083,2135,0,yes
+Fig.6j,C,L128A/ K131A,18,60,43,5000,5042,6083,2135,0,yes
+Fig.6j,D,K131A,18,60,43,7000,7042,5083,2435,0,yes
+Fig.S3b,B,Normal media: BSA; tetramer -,17,61,45,0,44,11626,4914,1000,yes
+Fig.S3b,C,Normal media: PD-L1; tetramer -,19,49,31,9060,9090,8825,5635,0,yes
+Fig.S3b,D,Normal media: BSA; tetramer PD-L1,16,63,48,11000,11047,12788,5968,0,yes
+Fig.S3b,E,Normal media: PD-L2; tetramer -,22,60,39,10147,10185,8925,3235,0,yes
+Fig.S3b,F,Normal media: BSA; tetramer PD-L2,16,58,43,12000,12042,12934,5968,0,yes
+Fig.S3b,G,B16F10 media: BSA; tetramer -,17,50,34,1000,1033,8926,3014,0,yes
+Fig.S3b,H,B16F10 media: PD-L1; tetramer -,18,63,46,13099,13144,7482,3235,0,yes
+Fig.S3b,I,B16F10 media: BSA; tetramer PD-L1,17,60,44,15000,15043,10000,3435,0,yes
+Fig.S3b,J,B16F10 media: PD-L2; tetramer -,24,63,40,14099,14138,6000,3235,0,yes
