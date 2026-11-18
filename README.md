@@ -13,6 +13,10 @@
 Kaitao Li, Paul Cardenas-Lizana, Jintian Lyu, Anna V. Kellner, Menglan Li, Peiwen Cong, Valencia E. Watson, Zhou Yuan, Eunseon Ahn, Larissa Doudy, Zhenhai Li, Khalid Salaita, Rafi Ahmed, Cheng Zhu. "Mechanical force regulates ligand binding and function of PD-1". *Nature Communications* 15, article 8339 (2024).
 DOI: [10.1038/s41467-024-52565-2](https://doi.org/10.1038/s41467-024-52565-2). Europe PMC: [PMC11437077](https://europepmc.org/article/PMC/PMC11437077).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `41467_2024_52565_MOESM8_ESM.xlsx`, the paper's "Source data" supplementary file (one sheet per figure panel). Six sheets contain reproduced values:
@@ -216,7 +220,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "The MD simulations were supported by an NSF award (MCA08X014) in advanced computing infrastructure for U.S. and performed in the Extreme Science and Engineering Discovery Environment (XSEDE). This work was supported by NIH grants R01CA243486 (to C.Z.), U01CA250040 (to C.Z. and R.A.), U01CA250040S2 (to C.Z. and V.E.W.), RM1GM145394 (to K.S.) and NIH NCI F31 grant F31CA243502 (A.V.K)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
