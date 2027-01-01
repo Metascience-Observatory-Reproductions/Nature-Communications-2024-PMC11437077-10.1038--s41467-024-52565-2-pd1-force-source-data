@@ -85,6 +85,34 @@ Five rows from four blocks (all 1,350 cells are in `compare.csv`). Fig.6i A29 an
 5. **Repeated values.** Fig.2c has 4 values repeated inside a column (e.g. B36 = B38 = 94.18223), Fig.3c has 1, and Fig.S3b column C rows 50-52 repeat rows 47-49 (109.7913, 194.9132, 53.65747). Fig.S3b B62 (119.8021) also appears at Fig.2c C99.
 6. **Fig3d precision.** Rows 3-12 of every column have at most one decimal; the reproduced blocks start in the rows where seven-digit values begin (D 31, E 14, F 16, G 13). Columns B and C also have seven-digit values from row 16 and have no block here.
 7. **Not reproduced:** 962 cells (list by column in the output).
+8. **The published p-values come from these cells (`figure_pvalues.py`).** All 21 p-values printed on Figs. 2C, 3C, 3D and 6I are recovered from the sheets with the two-tailed Mann–Whitney U test named in the legends. Eight are printed as exact numbers; the six of those whose groups contain reproduced cells are not recovered without these cells. Of the comparisons printed as <0.0001, all stay below 0.001 without the reproduced cells except WT vs the second box of Fig. 6I (p = 0.086 with 15 and 16 cells left).
+
+| sheet | comparison | printed p | all cells (n) | without generated cells (n) |
+|---|---|---|---|---|
+| Fig.2c | BSA vs PD-L1 bead | <0.0001 | 2.4e-06 (108, 118) | 2.8e-05 (34, 72) |
+| Fig.2c | BSA vs soluble PD-L1 | 0.0188 | 0.0188 (108, 112) | 0.3602 (34, 37) |
+| Fig.2c | BSA vs PD-L2 bead | <0.0001 | 1.0e-19 (108, 117) | 1.1e-09 (34, 46) |
+| Fig.2c | BSA vs soluble PD-L2 | 0.0047 | 0.0047 (108, 119) | 0.0108 (34, 88) |
+| Fig.2c | PD-L1 bead vs soluble | <0.0001 | 1.2e-10 (118, 112) | 1.5e-06 (72, 37) |
+| Fig.2c | PD-L2 bead vs soluble | <0.0001 | 5.7e-13 (117, 119) | 5.0e-09 (46, 88) |
+| Fig.3c | PD-L1 vs PD-L2, 12 pN | 0.1754 | 0.1754 (57, 59) | 0.1754 (57, 59) |
+| Fig.3c | PD-L1 vs PD-L2, 4.7 pN | 0.4342 | 0.4342 (58, 57) | 0.7055 (28, 11) |
+| Fig.3c | PD-L1, 12 vs 4.7 pN | 0.4575 | 0.4575 (57, 58) | 0.5120 (57, 28) |
+| Fig.3c | PD-L2, 12 vs 4.7 pN | 0.7248 | 0.7248 (59, 57) | 0.8113 (59, 11) |
+| Fig.3c | PD-L1, 4.7 pN vs 4.7 pN F1/2 | <0.0001 | 8.5e-12 (58, 60) | 1.6e-05 (28, 13) |
+| Fig.3c | PD-L2, 4.7 pN vs 4.7 pN F1/2 | <0.0001 | 4.9e-14 (57, 58) | 0.0007 (11, 13) |
+| Fig3d | PD-L1 vs PD-L2, 12 pN | 0.0021 | 0.0021 (57, 59) | 0.0021 (57, 59) |
+| Fig3d | PD-L1 vs PD-L2, 4.7 pN | <0.0001 | 2.8e-18 (58, 57) | 2.2e-05 (28, 11) |
+| Fig3d | PD-L1, 12 vs 4.7 pN | 0.5678 | 0.5678 (57, 58) | 0.8489 (57, 28) |
+| Fig3d | PD-L2, 12 vs 4.7 pN | <0.0001 | 8.0e-26 (59, 57) | 2.5e-10 (59, 11) |
+| Fig3d | PD-L1, 4.7 pN vs 4.7 pN F1/2 | <0.0001 | 1.0e-15 (58, 60) | 1.3e-05 (28, 13) |
+| Fig3d | PD-L2, 4.7 pN vs 4.7 pN F1/2 | <0.0001 | 7.9e-31 (57, 58) | 1.1e-05 (11, 10) |
+| Fig.6i | WT vs box 2 (plot: K131A, sheet: A132K) | <0.0001 | 1.5e-06 (59, 58) | 0.0856 (15, 16) |
+| Fig.6i | WT vs L128A/K131A | <0.0001 | 7.7e-12 (59, 59) | 0.0004 (15, 16) |
+| Fig.6i | WT vs box 4 (plot: A132K, sheet: K131A) | <0.0001 | 8.2e-16 (59, 59) | 1.8e-05 (15, 16) |
+
+   Exact test conditional on ties, except Fig. 2C: its groups have more than 100 cells and the printed values are those of the normal approximation (the exact test gives 0.0186 and 0.0045).
+9. **Labels in Fig. 6I.** The published plot draws the sheet's columns in order, but labels the second box K131A and the fourth A132K, where the sheet heads those columns A132K and K131A.
 
 ## Not explained
 
@@ -97,7 +125,7 @@ Five rows from four blocks (all 1,350 cells are in `compare.csv`). Fig.6i A29 an
 ## Open checks
 
 - Run `replay.m` in MATLAB: it recomputes `randn` and checks the exported values.
-- The p-values on the figures are images, so they were not compared with the sheets.
+- The published Fig. 6J plots values up to about 2 × 10^5, which are not on its sheet (the sheet repeats Fig.6i), so Fig. 6J was not compared. The published Fig. S3b was not compared either.
 - The Supplementary Information legend of Fig. S3 was not read.
 - A bioRxiv preprint of the paper exists (PMC10462004); it and any thesis by the authors were not compared.
 - Stream positions beyond 16,000 were not tested; shorter unreproduced runs (under 8 cells) were not screened.
@@ -114,7 +142,7 @@ Five rows from four blocks (all 1,350 cells are in `compare.csv`). Fig.6i A29 an
 
 - Found with `rngdetect` version 0.1.0 (PMC Open Access supplementary-spreadsheet screen, 2026-11-13).
 - Reviewer verdict: *pending*.
-- The authors and the journal have not been contacted.
+- The authors were emailed on 16 December 2026. The journal has not been contacted.
 - This repository documents a reproducible numerical match and does not establish how or why the values entered the paper.
 
 ## About this reproduction
@@ -202,11 +230,12 @@ cover the rest of the reproduction.
 | `matlab_randn_seed0.csv` | first 16,000 values of MATLAB `rng(0); randn(16000,1)` |
 | `replay.py` | regenerates the 1,350 cells (NumPy-free, standard library) and compares them; writes `compare.csv` |
 | `replay.m` | the same recipe for MATLAB or GNU Octave |
-| `checks.py` | the supporting observations |
+| `checks.py` | supporting observations 1 to 7 |
+| `figure_pvalues.py` | the p-values printed on Figs. 2C, 3C, 3D and 6I, recalculated with and without the reproduced cells |
 | `compare.csv` | published, generated and diff for every reproduced cell |
 | `blocks.csv` | the 33 blocks with their parameters |
 | `screen/` | `rngdetect screen` input and output for the runs that do not reproduce |
-| `requirements.txt` | `numpy` |
+| `requirements.txt` | `numpy`, `scipy` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, and the `compare.csv` they write |
 
 ## Run
@@ -215,6 +244,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python figure_pvalues.py
 octave --no-gui --quiet replay.m
 cd rngdetect_replay_kit && python replay.py
 ```
